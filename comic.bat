@@ -1,0 +1,1 @@
+start cmd /k "cd/e E:\anaconda3&&call E:\anaconda3\Scripts\activate.bat&&call conda activate ui &&call e:&&call cd E:\myf\Programming\PythonProjects\PySide6\comic-ai\&&call python E:\myf\Programming\PythonProjects\PySide6\comic-ai\comic.py %1 %2 %3 %4"

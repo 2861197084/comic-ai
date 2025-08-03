@@ -1,0 +1,16 @@
+{
+  "Card_Information": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "OS_Version": "Windows-11-10.0.26100-SP0",
+  "CUDA_Version": "V12.6.85",
+  "Python_Version": "3.12.11",
+  "Pytorch_Version": "2.7.1+cu126",
+  "Pytorch_CUDA": "True",
+  "Tensorflow_Version": "None",
+  "Tensorflow_CUDA": "None",
+  "PC_Framework": "AMD64",
+  "PC_Information": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "CPU_logic": "32",
+  "CPU_core": "24",
+  "CPU_Use": "CPU_1: 39.5%    CPU_2: 0.0%    CPU_3: 6.2%    CPU_4: 0.0%    CPU_5: 3.1%    CPU_6: 0.0%    CPU_7: 0.0%    CPU_8: 0.0%    CPU_9: 30.3%    CPU_10: 0.0%    CPU_11: 0.0%    CPU_12: 28.1%    CPU_13: 3.1%    CPU_14: 0.0%    CPU_15: 3.1%    CPU_16: 0.0%    \nCPU_17: 9.4%    CPU_18: 6.2%    CPU_19: 0.0%    CPU_20: 0.0%    CPU_21: 3.1%    CPU_22: 6.2%    CPU_23: 3.1%    CPU_24: 3.1%    CPU_25: 0.0%    CPU_26: 0.0%    CPU_27: 0.0%    CPU_28: 0.0%    CPU_29: 0.0%    CPU_30: 0.0%    CPU_31: 0.0%    CPU_32: 0.0%    ",
+  "Memory": "\u603b\u5185\u5b58: 63.63 G,   \u5df2\u4f7f\u7528\u5185\u5b58: 21.56 G,   \u672a\u4f7f\u7528\u5185\u5b58: 42.07 G,   \u5185\u5b58\u4f7f\u7528\u7387: 33.9%"
+}
